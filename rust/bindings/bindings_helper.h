@@ -99,6 +99,8 @@
 #include <net/genetlink.h>
 #include <net/netlink.h>
 #include <trace/events/rust_sample.h>
+#include <net/sch_generic.h>
+#include <net/pkt_sched.h>
 
 /*
  * The driver-core Rust code needs to know about some C driver-core private
