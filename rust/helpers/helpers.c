@@ -88,6 +88,7 @@
 #include "property.c"
 #include "pwm.c"
 #include "ratelimit.c"
+#include "qdisc.c"
 #include "rbtree.c"
 #include "rcu.c"
 #include "refcount.c"
