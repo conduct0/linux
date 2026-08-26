@@ -6,3 +6,6 @@
 pub mod phy;
 
 pub mod netlink;
+
+#[cfg(CONFIG_RUST_QDISC_ABSTRACTIONS)]
+pub mod qdisc;
